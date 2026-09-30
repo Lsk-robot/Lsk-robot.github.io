@@ -33,6 +33,7 @@ If you are interested in my reseach, feel free to drop me an email at shangke_ly
 
 
 # 🔥 News
+- *2026.09*: &nbsp; 🎉 One paper has been accepted by NeurIPS 2026! Congratulations to my collaborator Runze Li, Hongyin Zhang and all the co-authors.
 - *2026.08*: &nbsp; I will serve as an Associate Editor for ICRA2027@ Seoul, South Korea.
 - *2026.07*: &nbsp; I will serve as an Associate Editor for IEEE Robotics and Automation Letters (RA-L).
 - *2026.06*: &nbsp; 🎉 One paper has been accepted by IROS 2026! Congratulations to my collaborator Ning Liu and all the co-authors.
@@ -42,7 +43,6 @@ If you are interested in my reseach, feel free to drop me an email at shangke_ly
 - *2026.01*: &nbsp; 🎉 One paper has been accepted by ICRA 2026! Congratulations to my collaborator Zhefei Gong and all the co-authors.
 - *2025.11*: &nbsp; 🎉 One paper has been accepted by AAAI 2026! Congratulations to my collaborator Jian Song and all the co-authors.
 - *2025.09*: &nbsp; I will serve as an Associate Editor for ICRA2026@ Vienna, Austria.
-- *2025.09*: &nbsp;🎉🎉 I will join School of Robotics and Automation, Nanjing University (Suzhou Campus) as an Assistant Professor.
 
 # 📖 Educations
 - *2014.08 - 2019.03*, PhD, Nanyang Technological University, Singapore.
