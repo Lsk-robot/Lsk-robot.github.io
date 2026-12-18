@@ -75,7 +75,7 @@ Conference on Neural Information Processing Systems (NeurIPS), 2026
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CASE2026</div><img src='images/CASE2026.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CASE2026</div><img src='images/case2026.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Learning Robotic Policy with Imagined Transition: Mitigating the Trade-off between Robustness and Optimality] 
