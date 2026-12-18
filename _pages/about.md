@@ -248,7 +248,7 @@ IEEE Transactions on Systems, Man, and Cybernetics: Systems, vol. 54, no. 10, pp
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CEP2024</div><img src='images/CEP2024_c.jpg' alt="sym" width="100%"></div></div>
+<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CEP2024</div><img src='images/CEP2024_c.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [A Coordinated Framework of Aerial Manipulator for Safe and Compliant Physical Interaction] 
@@ -259,7 +259,7 @@ Control Engineering Practice, vol.146, 2024.
 
 - This paper proposes a coordinated interactive framework for aerial manipulators to achieve safe and compliant interaction when physically contacting the surroundings.
 </div>
-</div>
+</div> -->
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TASE2024</div><img src='images/TASE2024.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -300,7 +300,7 @@ IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2023
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TAES2023</div><img src='images/TAES2023.jpg' alt="sym" width="100%"></div></div>
+<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TAES2023</div><img src='images/TAES2023.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Quadrotor UAV: Collision Resilience Behaviors] 
@@ -311,7 +311,7 @@ IEEE Transactions on Aerospace and Electronic Systems, vol. 59, no. 3, pp. 2092-
 
 - In this article, a safety control scheme for quadrotor is proposed to guarantee collision resilience like flying insects.
 </div>
-</div>
+</div> -->
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">THM2022</div><img src='images/THM2022.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -326,7 +326,7 @@ IEEE Transactions on Human-Machine Systems, vol. 52, no. 5, pp.894-906, 2022.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TIM2022</div><img src='images/TIM2022.jpg' alt="sym" width="100%"></div></div>
+<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TIM2022</div><img src='images/TIM2022.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Compensation Filtering for Spacecraft Attitude Estimation Using Error-Covariance Reconstruction] 
@@ -337,9 +337,9 @@ IEEE Transactions on Instrumentation and Measurement, vol. 71, pp.1-10, 2022.
 
 - This article proposes a new scheme to reconstruct the error covariance matrix to minimize this truncation error. 
 </div>
-</div>
+</div> -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICUAS2021</div><img src='images/ICUAS2021.jpg' alt="sym" width="100%"></div></div>
+<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICUAS2021</div><img src='images/ICUAS2021.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Design of an Aerial Manipulator System Applied to Capture Missions] 
@@ -350,7 +350,7 @@ International Conference on Unmanned Aircraft Systems (ICUAS), 2021.
 
 - This paper proposes the design of an aerial manipulator system for capture missions. 
 </div>
-</div>
+</div> -->
 
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE-TCST2020</div><img src='images/TCST2020.jpg' alt="sym" width="100%"></div></div>
