@@ -62,6 +62,58 @@ If you are interested in my reseach, feel free to drop me an email at shangke_ly
 
 "†" equal contribution
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS2026</div><img src='images/Neurips.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[World-value-action model: Implicit planning for vision-language-action systems] 
+
+Runze Li, Hongyin Zhang, Junxi Jin, Qixin Zeng, Zifeng Zhuang, Yiqi Tang, **Shangke Lyu**, Donglin Wang
+
+Conference on Neural Information Processing Systems (NeurIPS), 2026
+
+- The proposed World-Value-Action (WAV) model enables implicit planning in VLA systems via latent-space inference, significantly improving long-horizon task success, generalization, and robustness.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CASE2026</div><img src='images/CASE2026.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Learning Robotic Policy with Imagined Transition: Mitigating the Trade-off between Robustness and Optimality] 
+
+Wei Xiao, **Shangke Lyu**, Zhefei Gong, Renjie Wang, Donglin Wang
+
+IEEE International Conference on Automation Science and Engineering (CASE), 2026.
+
+- To resolve the optimality-robustness trade-off in quadrupedal RL, we propose a two-stage framework incorporating disturbance-free "imagined transitions" as reference inputs, which aligns policy actions, accelerates training, and reduces tracking errors under disturbances.  
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR2026</div><img src='images/CVPR2026.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[HiF-VLA: Hindsight, Insight and Foresight through Motion Representation for Vision-Language-Action Models] 
+
+Minghui Lin, Pengxiang Ding, Shu Wang, Zifeng Zhuang, Yang Liu, Xinyang Tong, Wenxuan Song, **Shangke Lyu**, Siteng Huang, Donglin Wang
+
+IEEE/CVF Conference on Computer Vision and Pattern Recognition(CVPR), 2026.
+
+- We propose HiF-VLA (Hindsight, Insight,and Foresight for VLAs), a unified framework that leverages motion for bidirectional temporal reasoning.  
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICRA2026</div><img src='images/ICRA2026.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Robust Online Residual Refinement via Koopman-Guided Dynamics Modeling] 
+
+Zhefei Gong, **Shangke Lyu**, Pengxiang Ding, Wei Xiao, Donglin Wang
+
+The IEEE International Conference on Robotics and Automation (ICRA), 2026.
+
+- We introduce KORR (Koopman-guided Online Residual Refinement), a simple yet effective framework that conditions residual corrections on Koopman-predicted latent states, enabling globally informed and stable action refinement.  
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IROS2025</div><img src='images/iros2025_cover.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
