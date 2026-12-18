@@ -58,7 +58,7 @@ If you are interested in my reseach, feel free to drop me an email at shangke_ly
 - *07/2018* **Best Paper Award Finalists**, by The 2018 IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM).
 - *06/2016* **Best Conference Paper Award**, by The 2016 IEEE International Conference on Real-time Computing and Robotics (RCAR).
 
-# 📝 Recent Publications 
+# 📝 Selected Publications 
 
 "†" equal contribution
 
